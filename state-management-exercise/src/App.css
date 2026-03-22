@@ -1,0 +1,77 @@
+.container {
+  text-align: center;
+  padding: 30px;
+}
+
+.panels {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 40px;
+  margin: 30px 0;
+}
+
+.panel {
+  background-color: #11182c;
+  border: 1px solid #3a4a6a;
+  border-radius: 12px;
+  padding: 20px;
+  width: 200px;
+  height: 160px;
+  box-sizing: border-box;
+}
+
+.panel h2,
+.panel p {
+  margin: 0 0 10px 0;
+}
+
+.panel-status {
+  min-height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.panel-status p {
+  margin: 0;
+}
+
+.low {
+  color: #ffcc00;
+  font-weight: bold;
+}
+
+.dead {
+  color: #ff4d4d;
+  font-weight: bold;
+}
+
+button {
+  background-color: #3a7afe;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  margin-top: 15px;
+}
+
+button:hover {
+  background-color: #2f63d8;
+}
+
+.controls {
+  margin-top: 20px;
+}
+
+.button-area {
+  margin-bottom: 10px;
+  height: 50px;
+}
+
+/* THIS is the key fix */
+.message-area {
+  height: 32px;
+}
